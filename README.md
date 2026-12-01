@@ -9,6 +9,13 @@
 [![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/antio.svg)](https://anaconda.org/conda-forge/antio)
 [![Conda Platforms](https://img.shields.io/conda/pn/conda-forge/antio.svg)](https://anaconda.org/conda-forge/antio)
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mscheltienne/antio/main/assets/logo-dark.svg">
+    <img alt="antio" src="https://raw.githubusercontent.com/mscheltienne/antio/main/assets/logo-light.svg" width="320">
+  </picture>
+</p>
+
 # ANT I/O
 
 Python package to handle I/O with the CNT format from ANT Neuro.
