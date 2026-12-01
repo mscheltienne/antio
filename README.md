@@ -19,7 +19,7 @@
 # ANT I/O
 
 Python package to handle I/O with the CNT format from ANT Neuro.
-This software uses the [LIBEEP Library](http://libeep.sourceforge.net).
+This software uses the LIBEEP Library provided by [ANT Neuro](https://www.ant-neuro.com/).
 
 The version `0.1.0` has a function `antio.io.read_raw_ant` which can load a CNT file
 with most MNE-Python version. However, for advance parsing and features such as file
