@@ -9,10 +9,17 @@
 [![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/antio.svg)](https://anaconda.org/conda-forge/antio)
 [![Conda Platforms](https://img.shields.io/conda/pn/conda-forge/antio.svg)](https://anaconda.org/conda-forge/antio)
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mscheltienne/antio/main/assets/logo-dark.svg">
+    <img alt="antio" src="https://raw.githubusercontent.com/mscheltienne/antio/main/assets/logo-light.svg" width="320">
+  </picture>
+</p>
+
 # ANT I/O
 
 Python package to handle I/O with the CNT format from ANT Neuro.
-This software uses the [LIBEEP Library](http://libeep.sourceforge.net).
+This software uses the LIBEEP Library provided by [ANT Neuro](https://www.ant-neuro.com/).
 
 The version `0.1.0` has a function `antio.io.read_raw_ant` which can load a CNT file
 with most MNE-Python version. However, for advance parsing and features such as file
